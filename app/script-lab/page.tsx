@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 export default function ScriptLabPage() {
   return (
@@ -28,6 +29,10 @@ export default function ScriptLabPage() {
         <aside className="w-72 hidden md:flex flex-col border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-[#1a2634] overflow-y-auto">
           <div className="p-4">
             <div className="flex flex-col gap-1 mb-6">
+              <Link href="/dashboard" className="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 w-full text-left transition-colors mb-2">
+                <span className="material-symbols-outlined">arrow_back</span>
+                <span className="text-sm font-medium">Back to Dashboard</span>
+              </Link>
               <h3 className="px-3 text-slate-500 dark:text-slate-400 text-xs font-semibold uppercase tracking-wider mb-2">Script Categories</h3>
               {/* Active Item */}
               <button className="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/10 text-primary dark:text-primary dark:bg-primary/20 w-full text-left transition-colors">
@@ -121,7 +126,7 @@ export default function ScriptLabPage() {
                   </div>
                   {/* Editor Content */}
                   <div className="flex-1 p-6 relative">
-                    <textarea className="w-full h-full resize-none outline-none border-none bg-transparent text-lg leading-relaxed text-slate-800 dark:text-slate-200 placeholder-slate-400" spellCheck="false" defaultValue={`Hey everyone, it's Jane. \n\nYou might have seen the news about the Federal Reserve today. There's a lot of noise out there, but here's what it actually means for your mortgage rates.\n\nBasically, the Fed signaled they are pausing hikes for now. This stability is good news if you've been waiting on the sidelines.\n\nWhile we aren't seeing rates drop to 3% again anytime soon, today's move brings some much-needed predictability to the market. \n\nIf you're wondering how this specific news impacts your pre-approval or buying power, shoot me a DM. Let's run the numbers for your scenario.`}></textarea>
+                    <textarea className="w-full h-full resize-none outline-none border-none bg-transparent text-lg leading-relaxed text-slate-800 dark:text-slate-200 placeholder-slate-400" spellCheck="false" defaultValue="Hey everyone, it's Jane. &#10;&#10;You might have seen the news about the Federal Reserve today. There's a lot of noise out there, but here's what it actually means for your mortgage rates.&#10;&#10;Basically, the Fed signaled they are pausing hikes for now. This stability is good news if you've been waiting on the sidelines.&#10;&#10;While we aren't seeing rates drop to 3% again anytime soon, today's move brings some much-needed predictability to the market. &#10;&#10;If you're wondering how this specific news impacts your pre-approval or buying power, shoot me a DM. Let's run the numbers for your scenario."></textarea>
                   </div>
                   {/* Editor Footer/Feedback */}
                   <div className="px-4 py-3 border-t border-slate-200 dark:border-slate-800 flex justify-between items-center bg-slate-50 dark:bg-[#131d27]/50 rounded-b-xl">
@@ -160,7 +165,7 @@ export default function ScriptLabPage() {
                   <h3 className="text-slate-900 dark:text-white font-bold mb-4">Video Preview</h3>
                   {/* Video Placeholder */}
                   <div className="relative w-full aspect-[9/16] bg-slate-100 dark:bg-slate-900 rounded-lg overflow-hidden group mb-4">
-                    <div className="absolute inset-0 bg-cover bg-center opacity-80" data-alt="Professional woman in business suit smiling" style={{backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuC1oOSq0-PGVVJfJxlo_0shNtG-Iy7pXxUk8rc9jRjl9eWm5nWMKImveg6C2XUYmgQuPlK0YBIs1zBzAkSuKMv0DPsJ3VLoqohBiV-6-sv1gY6NV4-j-R3PibOQQ69B7NpGLDrzky37yWH-aLQrKxFCxKd-QYdE1cme6rXjSRu_mOea2Q5uTLDB8EQcymFhxhcL4nyN4jWcLnHnPD7WkcTr5OFmBakVRaHgOnzf8dEMTN_FidX728zTnulvFQwCtGsx5uR2y6ZDisM')"}}></div>
+                    <div className="absolute inset-0 bg-cover bg-center opacity-80" data-alt="Professional woman in business suit smiling" style={{backgroundImage: 'url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1oOSq0-PGVVJfJxlo_0shNtG-Iy7pXxUk8rc9jRjl9eWm5nWMKImveg6C2XUYmgQuPlK0YBIs1zBzAkSuKMv0DPsJ3VLoqohBiV-6-sv1gY6NV4-j-R3PibOQQ69B7NpGLDrzky37yWH-aLQrKxFCxKd-QYdE1cme6rXjSRu_mOea2Q5uTLDB8EQcymFhxhcL4nyN4jWcLnHnPD7WkcTr5OFmBakVRaHgOnzf8dEMTN_FidX728zTnulvFQwCtGsx5uR2y6ZDisM")'}}></div>
                     {/* Overlay Gradient */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
                     {/* Play Button */}
@@ -195,5 +200,5 @@ export default function ScriptLabPage() {
         </main>
       </div>
     </div>
-  )
+  );
 }
