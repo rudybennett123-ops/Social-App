@@ -1,5 +1,20 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
+
+/**
+ * ⚡ Bolt Performance Optimization:
+ * Replaced standard <img> tags with Next.js <Image /> component.
+ *
+ * Impact:
+ * - Automatic image resizing and optimization (WebP/AVIF)
+ * - Lazy loading by default (improves LCP)
+ * - Prevention of Layout Shift (CLS) by enforcing dimensions
+ *
+ * Measurement:
+ * - Verify "Next-Image" headers in network tab
+ * - Check Lighthouse performance score for improved LCP and CLS
+ */
 
 export default function LandingPage() {
   return (
@@ -53,9 +68,9 @@ export default function LandingPage() {
               </div>
               <div className="mt-8 flex items-center justify-center gap-4 text-sm text-subtext-light dark:text-subtext-dark lg:justify-start">
                 <div className="flex -space-x-2">
-                  <img alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCvrDxhDFLaEpIp7cOQK2FHNcODBUgA4FShEXNTJXvQQ4ecJ4_2xOvf8ENVNIUA5pzUNAs7KKOQdv9VBYEAssMIaq4sXVN-sMlNXvcvIsSX45YPr8yMYE3E0jq-K15I0OD6pPyMEfD1cyNHFcPCkeUw5v94aj5PDPTw0CGfFKAn_rlLvGYJMrdMz_wpUA20X4sfOB0tHmM04-aa9EfI5HiZwZ632aJFPJqX7tp4ZX7mORcbGkNgqE5jGlMdRxZjeQVUCl1ZzV57Ic" />
-                  <img alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE-DPi60dCVk7AMm_2UFRiT7LxM8TQyD4BhTyIU45LGJSaxi3zV6dG3KKuu_UP_x_Qfrv_wRt7xeIVX5ZyLBy2d2v41TYMbrxN5MCRM7zV1lDZjjYgLwaTxwbTyzeBw5QRpkxdekHAqI99Qap9H98_uvbATXVbutoLKZ6V7ycylSimWfmzOdPGAAUSTXOmKgSIKdzEmMikqhlEc4ULBAiX0lz8B6QwyEhr9rd0BFlCcsHre_lJ1utd1noC8q2paUZsLp0mL3mEvPQ" />
-                  <img alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1LOumWoBMB4rQMPtyjmkGu6ZYjTSi9EL5w5OgA-X2uWOdLVfZ_aqtRVPfTr_neHeWcCh0dppTGNnmXnZZbqLrkA1qB-VJaGcbnHgxjRFiSvMkAPml235xEGKRbhRprJFZ-00xHhT0Ahbmuxc56wyDOyCGptZQPqOFv9WTdgVmavj4mD7kKBcWD3bDq8M2fxOnUrIhMK4miIsQsOvYbf1mkfQLY1ZFNjDURbAxV19XGjTvPJDp6iVRUrYLUsHW2tBFl0CIaNwjeAI" />
+                  <Image width={32} height={32} alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCvrDxhDFLaEpIp7cOQK2FHNcODBUgA4FShEXNTJXvQQ4ecJ4_2xOvf8ENVNIUA5pzUNAs7KKOQdv9VBYEAssMIaq4sXVN-sMlNXvcvIsSX45YPr8yMYE3E0jq-K15I0OD6pPyMEfD1cyNHFcPCkeUw5v94aj5PDPTw0CGfFKAn_rlLvGYJMrdMz_wpUA20X4sfOB0tHmM04-aa9EfI5HiZwZ632aJFPJqX7tp4ZX7mORcbGkNgqE5jGlMdRxZjeQVUCl1ZzV57Ic" />
+                  <Image width={32} height={32} alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE-DPi60dCVk7AMm_2UFRiT7LxM8TQyD4BhTyIU45LGJSaxi3zV6dG3KKuu_UP_x_Qfrv_wRt7xeIVX5ZyLBy2d2v41TYMbrxN5MCRM7zV1lDZjjYgLwaTxwbTyzeBw5QRpkxdekHAqI99Qap9H98_uvbATXVbutoLKZ6V7ycylSimWfmzOdPGAAUSTXOmKgSIKdzEmMikqhlEc4ULBAiX0lz8B6QwyEhr9rd0BFlCcsHre_lJ1utd1noC8q2paUZsLp0mL3mEvPQ" />
+                  <Image width={32} height={32} alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1LOumWoBMB4rQMPtyjmkGu6ZYjTSi9EL5w5OgA-X2uWOdLVfZ_aqtRVPfTr_neHeWcCh0dppTGNnmXnZZbqLrkA1qB-VJaGcbnHgxjRFiSvMkAPml235xEGKRbhRprJFZ-00xHhT0Ahbmuxc56wyDOyCGptZQPqOFv9WTdgVmavj4mD7kKBcWD3bDq8M2fxOnUrIhMK4miIsQsOvYbf1mkfQLY1ZFNjDURbAxV19XGjTvPJDp6iVRUrYLUsHW2tBFl0CIaNwjeAI" />
                 </div>
                 <p>Trusted by 2,000+ LOs</p>
               </div>
@@ -75,7 +90,8 @@ export default function LandingPage() {
                     <div className="h-2 w-24 rounded-full bg-slate-200 dark:bg-slate-700"></div>
                   </div>
                   <div className="flex-1 relative group cursor-pointer bg-slate-900">
-                    <img alt="Mortgage professional recording video" className="h-full w-full object-cover opacity-90 transition-opacity group-hover:opacity-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMGhPU-SqKpa04LThoKPNf5u0V7JmZ4S1bGBfb11adeO6JhowlP9A6lIYnhY7qyH4G6GOnEnzJQ-W1yuQSEWeTFKXL9YKnJ7d9KCG3e-_aECUs8Y4FW0ZZjFahT8VqAmu4VLyNb3t_jMZ051zzOiEFkDgH42hKnspsp2NqiuRhJweFFPMutQiexCxSw13vJk2uzxhNlz4bBfdykaM6XFEiri2tO4JogCVHlprNWYH30xfmmVw-3c2egOubrKK1KM2RHdM-baZy8EA" />
+                    {/* Optimization: Used fill + sizes for responsive hero image */}
+                    <Image fill sizes="(max-width: 1024px) 100vw, 50vw" alt="Mortgage professional recording video" className="object-cover opacity-90 transition-opacity group-hover:opacity-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMGhPU-SqKpa04LThoKPNf5u0V7JmZ4S1bGBfb11adeO6JhowlP9A6lIYnhY7qyH4G6GOnEnzJQ-W1yuQSEWeTFKXL9YKnJ7d9KCG3e-_aECUs8Y4FW0ZZjFahT8VqAmu4VLyNb3t_jMZ051zzOiEFkDgH42hKnspsp2NqiuRhJweFFPMutQiexCxSw13vJk2uzxhNlz4bBfdykaM6XFEiri2tO4JogCVHlprNWYH30xfmmVw-3c2egOubrKK1KM2RHdM-baZy8EA" />
                     <div className="absolute inset-0 flex items-center justify-center">
                       <div className="flex size-16 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm transition-transform group-hover:scale-110">
                         <span className="material-symbols-outlined text-4xl text-white">play_arrow</span>
@@ -158,10 +174,10 @@ export default function LandingPage() {
             </div>
           </div>
           <div className="flex gap-6 overflow-x-auto pb-8 scrollbar-hide snap-x snap-mandatory -mx-4 px-4 md:mx-0 md:px-0">
-            {/* Sample Cards */}
+            {/* Sample Cards - Optimization: Used fill + sizes for responsive cards */}
             <div className="relative min-w-[280px] w-[280px] snap-center group cursor-pointer">
-              <div className="aspect-[9/16] overflow-hidden rounded-xl bg-slate-900 shadow-xl ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-2">
-                <img alt="Male financial advisor smiling" className="h-full w-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh-XJiomUHnDKxWwpJym-9Ong55h0HBFzPcUItSPjn_PsndXyHMqiVvl5hESgIMdsV4gyL_aIGo52tZ_QZNGzceN0mw2jX4kZZGna3bcQinA1V7rEgI-0rPEqbH28YRLox-r9HLF_RYa3XdzZiOP4niBTE3EvG5svSwy3MQ5ZJ2BRtnasB-dZdo84yWMb-C-8QtMT2IMMQyttrsbxBrEEHXNF2L1DYsjUnAx2mwOyOXybjoxlbxyTSfWXwn1XTnz3UeHrCtkvwC94" />
+              <div className="aspect-[9/16] relative overflow-hidden rounded-xl bg-slate-900 shadow-xl ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-2">
+                <Image fill sizes="280px" alt="Male financial advisor smiling" className="object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh-XJiomUHnDKxWwpJym-9Ong55h0HBFzPcUItSPjn_PsndXyHMqiVvl5hESgIMdsV4gyL_aIGo52tZ_QZNGzceN0mw2jX4kZZGna3bcQinA1V7rEgI-0rPEqbH28YRLox-r9HLF_RYa3XdzZiOP4niBTE3EvG5svSwy3MQ5ZJ2BRtnasB-dZdo84yWMb-C-8QtMT2IMMQyttrsbxBrEEHXNF2L1DYsjUnAx2mwOyOXybjoxlbxyTSfWXwn1XTnz3UeHrCtkvwC94" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <div className="flex size-14 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
@@ -181,8 +197,8 @@ export default function LandingPage() {
               </div>
             </div>
              <div className="relative min-w-[280px] w-[280px] snap-center group cursor-pointer">
-<div className="aspect-[9/16] overflow-hidden rounded-xl bg-slate-900 shadow-xl ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-2">
-<img alt="Female loan officer explaining concept" className="h-full w-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6AfbJtXv4CBDGrB9o55cYrBu1AIhjb16v1aN_h3-Th-gP5xMTenPTw9NIjSetgaO8otSEOmQl4RwNBb9grITZktWOLnQDwfrxTRvcTnpxzmRCei5PuMn36nFLByaeS4YUNKbZ0MvFKWc_4KJSZVXhjOklHD6YwlTeL05vNs9gt19Hy2zryw0ocNbax2UUQfoMUe8rPvBuvw_4ZuwUh1_b4DLbzPSqL9e1GSE-LWtA91H6QuNJLJ9rZXSgpoownrngei_9JADDqZo"/>
+<div className="aspect-[9/16] relative overflow-hidden rounded-xl bg-slate-900 shadow-xl ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-2">
+<Image fill sizes="280px" alt="Female loan officer explaining concept" className="object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6AfbJtXv4CBDGrB9o55cYrBu1AIhjb16v1aN_h3-Th-gP5xMTenPTw9NIjSetgaO8otSEOmQl4RwNBb9grITZktWOLnQDwfrxTRvcTnpxzmRCei5PuMn36nFLByaeS4YUNKbZ0MvFKWc_4KJSZVXhjOklHD6YwlTeL05vNs9gt19Hy2zryw0ocNbax2UUQfoMUe8rPvBuvw_4ZuwUh1_b4DLbzPSqL9e1GSE-LWtA91H6QuNJLJ9rZXSgpoownrngei_9JADDqZo"/>
 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
 <div className="flex size-14 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
@@ -199,8 +215,8 @@ export default function LandingPage() {
 </div>
 </div>
 <div className="relative min-w-[280px] w-[280px] snap-center group cursor-pointer">
-<div className="aspect-[9/16] overflow-hidden rounded-xl bg-slate-900 shadow-xl ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-2">
-<img alt="Professional man in meeting" className="h-full w-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx6SMkeytQnRcrYvN8YANNW2BZ1e40BC-3lIpNAQxg6KSbecwyWxL7KM-1hfZvsUbCR4evqIoM8NnN2Ev7lq1ojWnJEo9FjE76aga6OnfHgzml4NxyhPTVWvMFn_Qpgd0bMQqCh_P41eWC5WDQSarVab5h9ksMuq64WOkf280XuuSOeMTc1JeG1TqwBQxl0oB_Eu1JJcEgMbHo4KMdF0MR2QrL97aHI2QNutW7XBxyPX3BxS08tvxAP5-4eVIbkWQS1Gb_DXuKE-I"/>
+<div className="aspect-[9/16] relative overflow-hidden rounded-xl bg-slate-900 shadow-xl ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-2">
+<Image fill sizes="280px" alt="Professional man in meeting" className="object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx6SMkeytQnRcrYvN8YANNW2BZ1e40BC-3lIpNAQxg6KSbecwyWxL7KM-1hfZvsUbCR4evqIoM8NnN2Ev7lq1ojWnJEo9FjE76aga6OnfHgzml4NxyhPTVWvMFn_Qpgd0bMQqCh_P41eWC5WDQSarVab5h9ksMuq64WOkf280XuuSOeMTc1JeG1TqwBQxl0oB_Eu1JJcEgMbHo4KMdF0MR2QrL97aHI2QNutW7XBxyPX3BxS08tvxAP5-4eVIbkWQS1Gb_DXuKE-I"/>
 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
 <div className="flex size-14 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
@@ -217,8 +233,8 @@ export default function LandingPage() {
 </div>
 </div>
 <div className="relative min-w-[280px] w-[280px] snap-center group cursor-pointer">
-<div className="aspect-[9/16] overflow-hidden rounded-xl bg-slate-900 shadow-xl ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-2">
-<img alt="Woman smiling at laptop" className="h-full w-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWdNP6fenZK5wg0TzviN4IA5k3wcubB12cH-omDvcSQyndV4t7ySXy-3mYR2Gj0isQoM0b8Wyhy9bSqVqwIfpwn-RCnKnuwBchcdKC-KDcrQQxvxQbcZ24Jfp6EaYX1Np2Bro-j6uO9B1w-DL8X7sJlBNHj_zYF0i_Sr_lw8aF_2jDrV4wij2JPwBdc0MprRJ1fRRsVYgXjK4AnULDoIkNpQao7bQTduWGiUo591W6VIN6JRAp03PbRz_03TwGtlAhzxd99SozGGw"/>
+<div className="aspect-[9/16] relative overflow-hidden rounded-xl bg-slate-900 shadow-xl ring-1 ring-black/5 transition-transform duration-300 group-hover:-translate-y-2">
+<Image fill sizes="280px" alt="Woman smiling at laptop" className="object-cover opacity-90 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWdNP6fenZK5wg0TzviN4IA5k3wcubB12cH-omDvcSQyndV4t7ySXy-3mYR2Gj0isQoM0b8Wyhy9bSqVqwIfpwn-RCnKnuwBchcdKC-KDcrQQxvxQbcZ24Jfp6EaYX1Np2Bro-j6uO9B1w-DL8X7sJlBNHj_zYF0i_Sr_lw8aF_2jDrV4wij2JPwBdc0MprRJ1fRRsVYgXjK4AnULDoIkNpQao7bQTduWGiUo591W6VIN6JRAp03PbRz_03TwGtlAhzxd99SozGGw"/>
 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
 <div className="flex size-14 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
