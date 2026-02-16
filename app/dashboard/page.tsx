@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function DashboardPage() {
   return (
@@ -10,7 +11,15 @@ export default function DashboardPage() {
           <div className="flex flex-col gap-6">
             {/* User Profile */}
             <div className="flex gap-3 items-center px-2">
-              <div className="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ring-2 ring-primary/20" data-alt="Portrait of a professional loan officer" style={{backgroundImage: 'url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkCNFxHR7V0mnum69qZ6aCMAXQzRRnVUIiKa3Pa_j6Er42wpaUkErGfHJEqMer_LpJDGRhSHWTCkbiJLrD-RWE5IO0Q95n0YC9CVa42RtbPjaZ5k_b9frWf7NisNVG_1frVv7S_SIrDJ7evFt6IBqagZfv9k22fOpHfAzqREvRioo3KdEt8TBm3-NfD067qegXE7_Q3F5GskvgbXRqRf-qdNaEzGBOWje4qkMJxItn4mN1gar2dBy7lP2qiI-AQu3R0NUrY3oWUi4")'}}></div>
+              <div className="relative size-10 rounded-full ring-2 ring-primary/20 overflow-hidden shrink-0">
+                <Image
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkCNFxHR7V0mnum69qZ6aCMAXQzRRnVUIiKa3Pa_j6Er42wpaUkErGfHJEqMer_LpJDGRhSHWTCkbiJLrD-RWE5IO0Q95n0YC9CVa42RtbPjaZ5k_b9frWf7NisNVG_1frVv7S_SIrDJ7evFt6IBqagZfv9k22fOpHfAzqREvRioo3KdEt8TBm3-NfD067qegXE7_Q3F5GskvgbXRqRf-qdNaEzGBOWje4qkMJxItn4mN1gar2dBy7lP2qiI-AQu3R0NUrY3oWUi4"
+                  alt="Portrait of a professional loan officer"
+                  fill
+                  className="object-cover"
+                  sizes="40px"
+                />
+              </div>
               <div className="flex flex-col">
                 <h1 className="text-slate-900 dark:text-slate-100 text-sm font-bold leading-tight">Michael Scott</h1>
                 <p className="text-slate-500 dark:text-slate-400 text-xs font-medium">Loan Officer Portal</p>
@@ -120,7 +129,15 @@ export default function DashboardPage() {
                     <tr className="group hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
                       <td className="px-6 py-4">
                         <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded bg-slate-200 dark:bg-slate-700 bg-cover bg-center shrink-0" data-alt="Modern house exterior thumbnail" style={{backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCwZ6WRzNHYri-VSIczsT2f8817d0AtI1Hnn5i8tauobdyNBq_jWGJ6JZDMUhfStNrc5AhZ5qjx0SptEfK48SEULp5s7b5Q0v8JjO6cFZvV8tt5j9OqEKDunqFFPcFBVipmZi3-T1dWta2ZVM5PiZl0PKRU8QoTywj3eaMYqOwvsJ6VYUNfOmPmgGxRv4CsusN4YWm7GBAgVshLUQGkspNZn2NWVGWr-BAjnup2E06AzfYa9cU7AYc39-e-gahUOSDV6WvvaFU2_Ac')"}}></div>
+                          <div className="relative w-10 h-10 rounded bg-slate-200 dark:bg-slate-700 overflow-hidden shrink-0">
+                            <Image
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwZ6WRzNHYri-VSIczsT2f8817d0AtI1Hnn5i8tauobdyNBq_jWGJ6JZDMUhfStNrc5AhZ5qjx0SptEfK48SEULp5s7b5Q0v8JjO6cFZvV8tt5j9OqEKDunqFFPcFBVipmZi3-T1dWta2ZVM5PiZl0PKRU8QoTywj3eaMYqOwvsJ6VYUNfOmPmgGxRv4CsusN4YWm7GBAgVshLUQGkspNZn2NWVGWr-BAjnup2E06AzfYa9cU7AYc39-e-gahUOSDV6WvvaFU2_Ac"
+                              alt="Modern house exterior thumbnail"
+                              fill
+                              className="object-cover"
+                              sizes="40px"
+                            />
+                          </div>
                           <span className="font-bold text-slate-900 dark:text-slate-200">First-Time Buyer Guide</span>
                         </div>
                       </td>
@@ -135,7 +152,15 @@ export default function DashboardPage() {
                     <tr className="group hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
                       <td className="px-6 py-4">
                         <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded bg-slate-200 dark:bg-slate-700 bg-cover bg-center shrink-0" data-alt="Financial document thumbnail" style={{backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuA60YJVFsiWjMmI4hFCNX1gp_TmXDSJgI8uqXmCm96iCiknyCqCknvdjj2omDVQRxAJhz9AVc_5_bcXbvbE-ef4Ato2dO6XBTux6rI6m-8PyLxgEioLHziLutk846Qk82iYL3WxAhYSlIIQ8PU94FidqGDhNAp3gbtw9TAkAW1-CiZlMt_-hQKZGYf2iOG1AMhzlraCPtyFFGosjNE9E5o68zVLWg6wFOeKR-qM5I6Vy4jSdUOptxQ9kj8vBs3chERsv07tM73uU5o')"}}></div>
+                          <div className="relative w-10 h-10 rounded bg-slate-200 dark:bg-slate-700 overflow-hidden shrink-0">
+                            <Image
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuA60YJVFsiWjMmI4hFCNX1gp_TmXDSJgI8uqXmCm96iCiknyCqCknvdjj2omDVQRxAJhz9AVc_5_bcXbvbE-ef4Ato2dO6XBTux6rI6m-8PyLxgEioLHziLutk846Qk82iYL3WxAhYSlIIQ8PU94FidqGDhNAp3gbtw9TAkAW1-CiZlMt_-hQKZGYf2iOG1AMhzlraCPtyFFGosjNE9E5o68zVLWg6wFOeKR-qM5I6Vy4jSdUOptxQ9kj8vBs3chERsv07tM73uU5o"
+                              alt="Financial document thumbnail"
+                              fill
+                              className="object-cover"
+                              sizes="40px"
+                            />
+                          </div>
                           <span className="font-bold text-slate-900 dark:text-slate-200">Rates Update: Fall &#39;23</span>
                         </div>
                       </td>
@@ -150,7 +175,15 @@ export default function DashboardPage() {
                     <tr className="group hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
                       <td className="px-6 py-4">
                         <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 rounded bg-slate-200 dark:bg-slate-700 bg-cover bg-center shrink-0" data-alt="Calculator and keys thumbnail" style={{backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuAv2V3MvpDQEtMMEeOhY34Fi_-vamVH1KuBvHRyuEM3hpDAXPpsYH36lzWdqDdKBX2epBsYWfFLNdKTDnUiR6xEjXVvVuBtCxjxTi1FmbvzBbGYQPtRCn23qMoK6R2oqYo4CG_tpG1KJq0eruJ8w7Oau3aRqndNgYOxotxW16OMKlGPDTvnQkJ7KaqaGN8fP2Ste8iAysejEVm_YJUWiJrAg15rMRHDnSc5eZrAzoMXcTVKXdFx2QNBHTx8l41gDPkX3WBYTnEr7S0')"}}></div>
+                          <div className="relative w-10 h-10 rounded bg-slate-200 dark:bg-slate-700 overflow-hidden shrink-0">
+                            <Image
+                              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv2V3MvpDQEtMMEeOhY34Fi_-vamVH1KuBvHRyuEM3hpDAXPpsYH36lzWdqDdKBX2epBsYWfFLNdKTDnUiR6xEjXVvVuBtCxjxTi1FmbvzBbGYQPtRCn23qMoK6R2oqYo4CG_tpG1KJq0eruJ8w7Oau3aRqndNgYOxotxW16OMKlGPDTvnQkJ7KaqaGN8fP2Ste8iAysejEVm_YJUWiJrAg15rMRHDnSc5eZrAzoMXcTVKXdFx2QNBHTx8l41gDPkX3WBYTnEr7S0"
+                              alt="Refinance Mythbusting"
+                              fill
+                              className="object-cover"
+                              sizes="40px"
+                            />
+                          </div>
                           <span className="font-bold text-slate-900 dark:text-slate-200">Refinance Mythbusting</span>
                         </div>
                       </td>
@@ -168,9 +201,16 @@ export default function DashboardPage() {
             </div>
             {/* Success Story Card */}
             <div className="bg-white dark:bg-[#1e2936] rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col overflow-hidden">
-              <div className="h-40 bg-cover bg-center relative" data-alt="Professional woman in office smiling at laptop" style={{backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAGlKrOT7YQl5sMz3-Etvhkux7a_bNPv9TseMK8bfNdCfef97lhrJ8v0dCArqKEZjUyFy9hZTgQW0WEbJR0MqF82xwg9X_GckcgKjJGy7T7f0tuhsd_vUEisBkrVt_APRkDC5iPLT4FTOikDZ3lou65wG8gWP0EqGRBlbfmO2JFerAq-GrUphRkdvXtZJBhbe-JHfCssmezH3n9b8kurs46w-3CQ1L-hRiZdzlmHBUFLhaDr7yDdF3_R2pNdWm3lnWvkBQtBweJZk')"}}>
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-                <div className="absolute bottom-4 left-4 right-4">
+              <div className="h-40 relative overflow-hidden">
+                <Image
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAGlKrOT7YQl5sMz3-Etvhkux7a_bNPv9TseMK8bfNdCfef97lhrJ8v0dCArqKEZjUyFy9hZTgQW0WEbJR0MqF82xwg9X_GckcgKjJGy7T7f0tuhsd_vUEisBkrVt_APRkDC5iPLT4FTOikDZ3lou65wG8gWP0EqGRBlbfmO2JFerAq-GrUphRkdvXtZJBhbe-JHfCssmezH3n9b8kurs46w-3CQ1L-hRiZdzlmHBUFLhaDr7yDdF3_R2pNdWm3lnWvkBQtBweJZk"
+                  alt="Professional woman in office smiling at laptop"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1280px) 100vw, 33vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent z-10"></div>
+                <div className="absolute bottom-4 left-4 right-4 z-20">
                   <span className="bg-primary/90 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider mb-2 inline-block">Success Story</span>
                   <h3 className="text-white font-bold text-lg leading-tight">Christy&#39;s Win: 3 loans from one HELOC video</h3>
                 </div>
