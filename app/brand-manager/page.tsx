@@ -1,6 +1,15 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
+/**
+ * Performance Optimization:
+ * Replaced standard <img> tags and background images with Next.js <Image /> component.
+ * This provides:
+ * - Automatic image resizing and optimization (WebP/AVIF).
+ * - Lazy loading by default (except for priority images).
+ * - Prevention of Cumulative Layout Shift (CLS) by reserving space.
+ */
 export default function BrandManagerPage() {
   return (
     <div className="bg-background-light dark:bg-background-dark text-[#0d141b] dark:text-white font-display overflow-hidden h-screen flex">
@@ -9,7 +18,15 @@ export default function BrandManagerPage() {
         <div className="flex h-full flex-col justify-between p-4">
           <div className="flex flex-col gap-4">
             <div className="flex gap-3 items-center mb-4">
-              <div className="bg-center bg-no-repeat bg-cover rounded-full size-12 shadow-sm border border-white" data-alt="Company logo abstract" style={{backgroundImage: 'url("https://lh3.googleusercontent.com/aida-public/AB6AXuC7D2NMBPmPKVg2CtKWix4IDFjgqgddJL-mO91TiVP2cmLSeDQfGMVQyIajWSV2fxs0YYNvN48r8MAkFbYuZnBZcz_qhIIy4ZHQItNMaG_BciE7EYZqWfpPbLc0Nih9J_Be2G6fJ3ck8oTgwS8cCK9J4Mp88pIE-U6QhI4e3x-qxxZrdwF60CKxI_hXI0Qba3RpgX47AWw6cTubWSVmpDbL6hAjoYejSWQLdl1D2MZ5fbFwqq9LesaaC71C3GVQKLrL4fjs7jz4Q9k")'}}></div>
+              {/* Optimized: Replaced background image with <Image fill /> for better performance and responsiveness */}
+              <div className="relative rounded-full size-12 shadow-sm border border-white overflow-hidden" data-alt="Company logo abstract">
+                <Image
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7D2NMBPmPKVg2CtKWix4IDFjgqgddJL-mO91TiVP2cmLSeDQfGMVQyIajWSV2fxs0YYNvN48r8MAkFbYuZnBZcz_qhIIy4ZHQItNMaG_BciE7EYZqWfpPbLc0Nih9J_Be2G6fJ3ck8oTgwS8cCK9J4Mp88pIE-U6QhI4e3x-qxxZrdwF60CKxI_hXI0Qba3RpgX47AWw6cTubWSVmpDbL6hAjoYejSWQLdl1D2MZ5fbFwqq9LesaaC71C3GVQKLrL4fjs7jz4Q9k"
+                  alt="Company logo abstract"
+                  fill
+                  className="object-cover"
+                />
+              </div>
               <div className="flex flex-col">
                 <h1 className="text-base font-bold leading-normal">Brokerage Admin</h1>
                 <p className="text-[#4c739a] text-xs font-medium uppercase tracking-wider">Global Settings</p>
@@ -75,7 +92,15 @@ export default function BrandManagerPage() {
                 <div className="flex flex-col sm:flex-row gap-6 items-center">
                   <div className="w-full sm:w-1/3 aspect-video bg-[#f8fafc] dark:bg-slate-800 rounded-xl border-2 border-dashed border-gray-300 dark:border-gray-600 flex flex-col items-center justify-center p-4 cursor-pointer hover:border-primary transition-colors group">
                     <div className="bg-white p-2 rounded-lg shadow-sm mb-3">
-                      <img alt="Current Logo" className="h-8 object-contain" data-alt="Abstract colorful logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcOmBwuhn3n2hHP0RHnCTdzxjkhUxUhleTbk1uv-Glnn_4dqyv2GeZsixMyY-AD0PmDsV00s4jpXq9I1sWplBpVNt-0ggcmB0HyMVPN7amxuvU5cCDKVzvPCFyCjFy76_hTq2gfEecpiwjgxIuQp_uqDIozrBOz9h-Z8AMVbWSL9VfVgpCW5ssoKjNCE53DPRdokTtUVcjD-vozyW-w221wUXko8QGcaNdzH39kdL_4pGDlm9Qir5Z1JlzsfRzThJsctWYjRxT3VE" />
+                      {/* Optimized: Using Next.js Image for automatic format selection and resizing */}
+                      <Image
+                        alt="Current Logo"
+                        className="h-8 w-auto object-contain"
+                        data-alt="Abstract colorful logo icon"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcOmBwuhn3n2hHP0RHnCTdzxjkhUxUhleTbk1uv-Glnn_4dqyv2GeZsixMyY-AD0PmDsV00s4jpXq9I1sWplBpVNt-0ggcmB0HyMVPN7amxuvU5cCDKVzvPCFyCjFy76_hTq2gfEecpiwjgxIuQp_uqDIozrBOz9h-Z8AMVbWSL9VfVgpCW5ssoKjNCE53DPRdokTtUVcjD-vozyW-w221wUXko8QGcaNdzH39kdL_4pGDlm9Qir5Z1JlzsfRzThJsctWYjRxT3VE"
+                        width={200}
+                        height={60}
+                      />
                     </div>
                     <span className="text-xs text-gray-500 group-hover:text-primary font-medium">Click to replace</span>
                   </div>
@@ -197,7 +222,15 @@ export default function BrandManagerPage() {
                     {/* User Logo Injection */}
                     <div className="absolute top-4 left-6 flex items-center gap-2">
                       <div className="bg-white p-1 rounded">
-                        <img className="h-6 w-auto object-contain" data-alt="Small preview logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_QUQRxNqdnd3XDw4NLccXl9ihSObdANBaM0ce1Pw_M8lICBRcqGb-xqnuL2CvDtfdP-h2gaKmmEYK9WHxSYkE3cUscUXMEeioD7-NX-PSom7WZlnurQOPwdcZRx_LQqfaFR5VypYNa0HP-1s7pSLjvLFgvLVhL2DF7Q71rprDL55DU88-ftxp2jbJP2xtqKA2zDgnfluvfz_fEUm9_L7Avkfeu1h94d_a3CoKIpEQaap-dCMvcACZNHzllIWkhXgqsm6kqxz2Cuc" />
+                        {/* Optimized: Replaced <img> with <Image /> to reduce CLS and serve modern formats */}
+                        <Image
+                          className="h-6 w-auto object-contain"
+                          data-alt="Small preview logo"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_QUQRxNqdnd3XDw4NLccXl9ihSObdANBaM0ce1Pw_M8lICBRcqGb-xqnuL2CvDtfdP-h2gaKmmEYK9WHxSYkE3cUscUXMEeioD7-NX-PSom7WZlnurQOPwdcZRx_LQqfaFR5VypYNa0HP-1s7pSLjvLFgvLVhL2DF7Q71rprDL55DU88-ftxp2jbJP2xtqKA2zDgnfluvfz_fEUm9_L7Avkfeu1h94d_a3CoKIpEQaap-dCMvcACZNHzllIWkhXgqsm6kqxz2Cuc"
+                          width={100}
+                          height={30}
+                          alt="Small preview logo"
+                        />
                       </div>
                     </div>
                     <div className="absolute top-4 right-6 text-sm font-medium opacity-80">
@@ -213,7 +246,15 @@ export default function BrandManagerPage() {
                   <div className="p-8 max-w-md mx-auto">
                     <div className="flex items-center gap-4 mb-6">
                       <div className="w-16 h-16 rounded-full bg-gray-200 overflow-hidden shrink-0 border-2 border-white shadow-md">
-                        <img className="w-full h-full object-cover" data-alt="Portrait of loan officer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZTj5tWJK_Yh3eWXK8oU38TBAIajj208rkU0q2KXImPqeC_sGb0cx2YHf4rIji-dmTw7FDDDSjXyN5XBIjpOMt-WfleciMtuVBM2FeCWdS4yTzzOfyQxQ9fU4KmODZpWfde3FhyWx5QzYUeKBYdjTC8duOyANo6SWAgPeTQXXM1IHvsrbQJIEKsN6fEjNQ3pidPGEMTICr43MXfdRsw-BpsXq17Ce0z0K06VSnFMO1-x3UTYk6v5dVZhHFMtIgTSEDTA13OBlR5BE" />
+                        {/* Optimized: Using <Image /> ensures the portrait is loaded efficiently */}
+                        <Image
+                          className="w-full h-full object-cover"
+                          data-alt="Portrait of loan officer"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZTj5tWJK_Yh3eWXK8oU38TBAIajj208rkU0q2KXImPqeC_sGb0cx2YHf4rIji-dmTw7FDDDSjXyN5XBIjpOMt-WfleciMtuVBM2FeCWdS4yTzzOfyQxQ9fU4KmODZpWfde3FhyWx5QzYUeKBYdjTC8duOyANo6SWAgPeTQXXM1IHvsrbQJIEKsN6fEjNQ3pidPGEMTICr43MXfdRsw-BpsXq17Ce0z0K06VSnFMO1-x3UTYk6v5dVZhHFMtIgTSEDTA13OBlR5BE"
+                          width={64}
+                          height={64}
+                          alt="Portrait of loan officer"
+                        />
                       </div>
                       <div>
                         <h4 className="font-bold text-gray-900">John Doe</h4>
