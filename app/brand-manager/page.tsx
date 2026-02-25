@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function BrandManagerPage() {
   return (
@@ -75,7 +76,15 @@ export default function BrandManagerPage() {
                 <div className="flex flex-col sm:flex-row gap-6 items-center">
                   <div className="w-full sm:w-1/3 aspect-video bg-[#f8fafc] dark:bg-slate-800 rounded-xl border-2 border-dashed border-gray-300 dark:border-gray-600 flex flex-col items-center justify-center p-4 cursor-pointer hover:border-primary transition-colors group">
                     <div className="bg-white p-2 rounded-lg shadow-sm mb-3">
-                      <img alt="Current Logo" className="h-8 object-contain" data-alt="Abstract colorful logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcOmBwuhn3n2hHP0RHnCTdzxjkhUxUhleTbk1uv-Glnn_4dqyv2GeZsixMyY-AD0PmDsV00s4jpXq9I1sWplBpVNt-0ggcmB0HyMVPN7amxuvU5cCDKVzvPCFyCjFy76_hTq2gfEecpiwjgxIuQp_uqDIozrBOz9h-Z8AMVbWSL9VfVgpCW5ssoKjNCE53DPRdokTtUVcjD-vozyW-w221wUXko8QGcaNdzH39kdL_4pGDlm9Qir5Z1JlzsfRzThJsctWYjRxT3VE" />
+                      <Image
+                        alt="Current Logo"
+                        className="h-8 w-auto object-contain"
+                        data-alt="Abstract colorful logo icon"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcOmBwuhn3n2hHP0RHnCTdzxjkhUxUhleTbk1uv-Glnn_4dqyv2GeZsixMyY-AD0PmDsV00s4jpXq9I1sWplBpVNt-0ggcmB0HyMVPN7amxuvU5cCDKVzvPCFyCjFy76_hTq2gfEecpiwjgxIuQp_uqDIozrBOz9h-Z8AMVbWSL9VfVgpCW5ssoKjNCE53DPRdokTtUVcjD-vozyW-w221wUXko8QGcaNdzH39kdL_4pGDlm9Qir5Z1JlzsfRzThJsctWYjRxT3VE"
+                        width={0}
+                        height={0}
+                        sizes="100vw"
+                      />
                     </div>
                     <span className="text-xs text-gray-500 group-hover:text-primary font-medium">Click to replace</span>
                   </div>
@@ -197,7 +206,15 @@ export default function BrandManagerPage() {
                     {/* User Logo Injection */}
                     <div className="absolute top-4 left-6 flex items-center gap-2">
                       <div className="bg-white p-1 rounded">
-                        <img className="h-6 w-auto object-contain" data-alt="Small preview logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_QUQRxNqdnd3XDw4NLccXl9ihSObdANBaM0ce1Pw_M8lICBRcqGb-xqnuL2CvDtfdP-h2gaKmmEYK9WHxSYkE3cUscUXMEeioD7-NX-PSom7WZlnurQOPwdcZRx_LQqfaFR5VypYNa0HP-1s7pSLjvLFgvLVhL2DF7Q71rprDL55DU88-ftxp2jbJP2xtqKA2zDgnfluvfz_fEUm9_L7Avkfeu1h94d_a3CoKIpEQaap-dCMvcACZNHzllIWkhXgqsm6kqxz2Cuc" />
+                        <Image
+                          className="h-6 w-auto object-contain"
+                          data-alt="Small preview logo"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_QUQRxNqdnd3XDw4NLccXl9ihSObdANBaM0ce1Pw_M8lICBRcqGb-xqnuL2CvDtfdP-h2gaKmmEYK9WHxSYkE3cUscUXMEeioD7-NX-PSom7WZlnurQOPwdcZRx_LQqfaFR5VypYNa0HP-1s7pSLjvLFgvLVhL2DF7Q71rprDL55DU88-ftxp2jbJP2xtqKA2zDgnfluvfz_fEUm9_L7Avkfeu1h94d_a3CoKIpEQaap-dCMvcACZNHzllIWkhXgqsm6kqxz2Cuc"
+                          alt="Small preview logo"
+                          width={0}
+                          height={0}
+                          sizes="100vw"
+                        />
                       </div>
                     </div>
                     <div className="absolute top-4 right-6 text-sm font-medium opacity-80">
@@ -212,8 +229,15 @@ export default function BrandManagerPage() {
                   {/* LO Content Section */}
                   <div className="p-8 max-w-md mx-auto">
                     <div className="flex items-center gap-4 mb-6">
-                      <div className="w-16 h-16 rounded-full bg-gray-200 overflow-hidden shrink-0 border-2 border-white shadow-md">
-                        <img className="w-full h-full object-cover" data-alt="Portrait of loan officer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZTj5tWJK_Yh3eWXK8oU38TBAIajj208rkU0q2KXImPqeC_sGb0cx2YHf4rIji-dmTw7FDDDSjXyN5XBIjpOMt-WfleciMtuVBM2FeCWdS4yTzzOfyQxQ9fU4KmODZpWfde3FhyWx5QzYUeKBYdjTC8duOyANo6SWAgPeTQXXM1IHvsrbQJIEKsN6fEjNQ3pidPGEMTICr43MXfdRsw-BpsXq17Ce0z0K06VSnFMO1-x3UTYk6v5dVZhHFMtIgTSEDTA13OBlR5BE" />
+                      <div className="relative w-16 h-16 rounded-full bg-gray-200 overflow-hidden shrink-0 border-2 border-white shadow-md">
+                        <Image
+                          className="object-cover"
+                          data-alt="Portrait of loan officer"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZTj5tWJK_Yh3eWXK8oU38TBAIajj208rkU0q2KXImPqeC_sGb0cx2YHf4rIji-dmTw7FDDDSjXyN5XBIjpOMt-WfleciMtuVBM2FeCWdS4yTzzOfyQxQ9fU4KmODZpWfde3FhyWx5QzYUeKBYdjTC8duOyANo6SWAgPeTQXXM1IHvsrbQJIEKsN6fEjNQ3pidPGEMTICr43MXfdRsw-BpsXq17Ce0z0K06VSnFMO1-x3UTYk6v5dVZhHFMtIgTSEDTA13OBlR5BE"
+                          alt="Portrait of loan officer"
+                          fill
+                          sizes="64px"
+                        />
                       </div>
                       <div>
                         <h4 className="font-bold text-gray-900">John Doe</h4>
