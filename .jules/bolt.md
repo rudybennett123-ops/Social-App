@@ -1,0 +1,3 @@
+## 2024-03-09 - [Next.js Image Component NextConfig External Domains]
+**Learning:** Next.js `<Image />` component requires configuring `remotePatterns` in `next.config.ts` if images are loaded from an external domain (e.g., `lh3.googleusercontent.com`), otherwise it will fail at runtime. Also, using the `fill` property on `<Image />` components requires the parent element to have `position: relative`. LCP hero images need the `priority` property to load optimally.
+**Action:** Always verify image domains are added to `next.config.ts` when replacing `<img>` with `<Image />`, ensure parent containers are relative, and set priority for above-the-fold images.
