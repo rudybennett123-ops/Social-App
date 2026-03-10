@@ -1,0 +1,3 @@
+## 2024-10-24 - [Next.js Image Fill in Flex Containers]
+**Learning:** When using the `fill` prop with Next.js `<Image />`, the parent element must be assigned `position: relative`. However, if the parent is a flex item (e.g., has `flex-1`), it additionally requires an explicit height (like `min-h-[300px]`) to prevent layout collapse. Failing to add this explicit height causes the flex item to collapse to a height of 0 since the absolutely positioned image does not contribute to the parent's content height.
+**Action:** Always verify parent container layout constraints when replacing `<img>` tags with `<Image fill />` components, specifically adding explicit heights to parent flex items.
