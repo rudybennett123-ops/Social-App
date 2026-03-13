@@ -1,0 +1,3 @@
+## 2024-05-18 - [Next.js Image Component Migration]
+**Learning:** Using `fill` prop with Next.js `<Image />` component requires the parent element to have `position: relative`. Additionally, failing to assign an explicit size to Flex items containing `fill` `<Image />` elements will cause the entire item layout to collapse.
+**Action:** Always ensure parent wrappers of `fill` `<Image />` elements are explicitly styled (`relative`, explicit height bounds for flex children) to avoid unexpected CSS layout breaks during hover transforms or flex container resizing.
