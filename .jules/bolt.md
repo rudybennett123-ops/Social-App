@@ -1,0 +1,3 @@
+## 2024-05-24 - Next.js `next/image` Layout Shift with `fill` and Transforms
+**Learning:** When replacing standard `<img>` tags with Next.js `<Image fill />` components inside clipping containers (`overflow-hidden`, `rounded-xl`), the parent element *must* have `position: relative` (e.g., Tailwind's `relative`). Otherwise, the absolutely positioned image escapes the container boundaries, especially during CSS hover transforms (like `group-hover:scale-105`), breaking the entire grid layout.
+**Action:** Always verify the direct parent of an `<Image fill />` has `relative` positioning and explicit dimensions or height, particularly in Flexbox/Grid layouts to prevent rendering collapses.
