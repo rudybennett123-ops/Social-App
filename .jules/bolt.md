@@ -1,0 +1,3 @@
+## 2024-05-24 - [Next.js Image fill layout collapse]
+**Learning:** When using the `fill` prop with Next.js `<Image />`, the parent element must be assigned `position: relative`. However, if the parent is a flex item, it typically requires explicit height to prevent layout collapse. Interestingly, a `relative flex-1` container inside a height-bounded parent will seamlessly retain boundaries without extra height declarations assuming `sizes` are correctly configured.
+**Action:** Always verify parent container positioning and flex/height constraints when converting standard `<img>` tags to `<Image fill />` to prevent unexpected layout shifts.
