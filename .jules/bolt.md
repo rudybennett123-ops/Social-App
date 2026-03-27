@@ -1,0 +1,3 @@
+## 2024-05-18 - Optimize Hero Image LCP
+**Learning:** Next.js `<Image fill={true} />` is an excellent way to maintain a responsive background-style image container without explicit height bounds. It requires the parent to have `position: relative` (which was already in place). Adding `priority={true}` ensures Next.js eagerly loads the LCP element. Also, `lh3.googleusercontent.com` must be explicitly added to `images.remotePatterns` in `next.config.ts`.
+**Action:** When converting raw `<img />` tags to `<Image />`, always verify the parent container's positioning and update `next.config.ts` if the source is external. Run `pnpm lint` and `pnpm build` to catch `next/image` errors early.
