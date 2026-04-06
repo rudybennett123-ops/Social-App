@@ -1,0 +1,3 @@
+## 2024-04-06 - [Next/Image Optimization in Dashboard]
+**Learning:** Using `fill` for Next.js Image component in a flex item (like the avatar container in app/brand-manager/page.tsx) without explicit height constraints requires setting the parent element to `position: relative`. Also to maintain aspect ratio for logos, standard practice in this codebase is to set `width={0} height={0} sizes="100vw"` along with custom styles like `style={{ width: 'auto', height: '1.5rem' }}`.
+**Action:** Always add `relative` to the parent when converting `<img>` to `<Image fill />` within avatars, and apply the 0-width trick for logos.
