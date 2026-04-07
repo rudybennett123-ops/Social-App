@@ -1,0 +1,3 @@
+## 2025-02-14 - Using `next/image` for LCP elements
+**Learning:** Optimizing LCP (Largest Contentful Paint) elements is critical for frontend performance. The codebase contained raw `<img>` tags for hero images.
+**Action:** Replaced the main hero `<img>` tag in `app/page.tsx` with Next.js `<Image />` component. Set `priority={true}` for LCP optimization, configured `images.remotePatterns` in `next.config.ts` for external sources (`lh3.googleusercontent.com`), and matched CSS layout with `fill` and `sizes` props. Next time, always check if LCP elements are properly optimized.
