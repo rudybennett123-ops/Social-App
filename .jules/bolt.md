@@ -1,0 +1,3 @@
+## 2026-04-17 - Hero Image LCP Optimization with Next.js Image Component
+**Learning:** The landing page contained a large hero image utilizing a standard `<img>` tag. This acts as the Largest Contentful Paint (LCP) element, making it a critical path for performance. Using a standard image tag here misses out on Next.js automatic image optimization, layout shift prevention, and priority preloading capabilities.
+**Action:** When identifying hero images or prominent visual assets in Next.js applications, replace standard `<img>` tags with `next/image`'s `<Image />` component using `priority={true}`, appropriate `sizes`, and `fill` (with a relative parent container) to ensure optimal LCP and zero layout shift.
