@@ -1,0 +1,3 @@
+## 2024-04-20 - [Next.js Image absolute positioning constraint loss]
+**Learning:** When replacing an `<img>` tag that has explicit width/height with a Next.js `<Image fill />` component, the `fill` prop causes the element to be `position: absolute`. If the parent container has `overflow: hidden` (like `rounded-xl` for cards) but lacks `position: relative`, the `fill` image will escape the boundary box and its border-radius constraint, breaking the layout.
+**Action:** Always verify the immediate parent of a `<Image fill />` tag has `position: relative` explicitly set in Tailwind or CSS to prevent border-radius or boundary box breakout.
