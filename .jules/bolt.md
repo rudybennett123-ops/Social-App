@@ -1,0 +1,3 @@
+## 2024-04-21 - [LCP Optimization via Image Component]
+**Learning:** The project uses raw `<img>` tags for images throughout the application, triggering multiple Next.js lint warnings for `@next/next/no-img-element`. This is detrimental to frontend performance as it can lead to slower Largest Contentful Paint (LCP) and lack of lazy-loading/automatic optimization.
+**Action:** Replace key `<img>` elements with `next/image`'s `<Image />` component, prioritizing the hero/LCP images (like the ones on the Landing Page `app/page.tsx`). We also need to fix a couple of minor lint errors in order to run `npm run lint` cleanly.
