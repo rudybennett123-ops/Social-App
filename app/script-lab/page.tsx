@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function ScriptLabPage() {
   return (
@@ -17,8 +18,9 @@ export default function ScriptLabPage() {
             <span className="material-symbols-outlined text-[20px]">notifications</span>
           </button>
           <button className="flex h-10 items-center justify-center gap-2 rounded-lg bg-slate-100 dark:bg-slate-800 pl-3 pr-4 text-slate-900 dark:text-white hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
-            <div className="h-6 w-6 rounded-full bg-slate-300 overflow-hidden">
-              <img alt="User Profile" className="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl4JQ9CjSMM5aBY5lGI6iPgZQ6MJZX9XFpsqKIKTgCyF0iC2zDGv7tE3S9Y5IPeMoFrsBXK6lna3dIRhrAiPlXgddT35lTznEpkSZ-kiAp0Ds8wi8gBT9lgxJzLtzRIFV2g13Q_gJe7rS39Av7Biu7RI4TeSxxuxe346ORCASKRAkTepsRZ-ooH4uGW1s7T60S4vgyxqlzTvvnrMSejTco4M-8BYOXgu8obb16WKEtm5iC_fek448ppoZKk-fssD_LyPtM7eoFx-E" />
+            <div className="h-6 w-6 rounded-full bg-slate-300 overflow-hidden relative">
+              {/* ⚡ Bolt: Converted img to next/image for automatic optimization and lazy loading */}
+              <Image alt="User Profile" className="object-cover" fill sizes="24px" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl4JQ9CjSMM5aBY5lGI6iPgZQ6MJZX9XFpsqKIKTgCyF0iC2zDGv7tE3S9Y5IPeMoFrsBXK6lna3dIRhrAiPlXgddT35lTznEpkSZ-kiAp0Ds8wi8gBT9lgxJzLtzRIFV2g13Q_gJe7rS39Av7Biu7RI4TeSxxuxe346ORCASKRAkTepsRZ-ooH4uGW1s7T60S4vgyxqlzTvvnrMSejTco4M-8BYOXgu8obb16WKEtm5iC_fek448ppoZKk-fssD_LyPtM7eoFx-E" />
             </div>
             <span className="text-sm font-bold">Jane Doe</span>
           </button>
@@ -155,7 +157,8 @@ export default function ScriptLabPage() {
                     <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 ml-13 pl-1">Automatically appends NMLS #12345 &amp; Equal Housing Lender logo to video.</p>
                   </div>
                   <div className="hidden sm:flex items-center gap-2 opacity-50">
-                    <img alt="Equal Housing Lender" className="h-8 grayscale" data-alt="Equal housing lender logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8KVoj_OZWb5pxTkR_N-s9lUo7rKpJ0V-lGAP5Y_2F3EHW_3-jOKywa7CRGJ1ARl482o2-juJa_TqOiLKsJxT0b52uto3gDnU6WY1sOh1ipErbkCF8e9ocdjMHNJll6GPbOf9bO52MRKl2TZPJTpUsixqeyW9d2CLosAp4-zDLwiZU8QScOfKxFG_DeyFslRogPVfsFDkkcQR-xzeBTg-nnGGsAla8EOtjyoXezU0D4kPc4fmZMW-jjfW288_0VbyNo-uCrIcjatk" />
+                    {/* ⚡ Bolt: Converted img to next/image for automatic optimization and lazy loading */}
+                    <Image alt="Equal Housing Lender" className="h-8 w-auto grayscale" data-alt="Equal housing lender logo icon" height={0} sizes="100vw" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8KVoj_OZWb5pxTkR_N-s9lUo7rKpJ0V-lGAP5Y_2F3EHW_3-jOKywa7CRGJ1ARl482o2-juJa_TqOiLKsJxT0b52uto3gDnU6WY1sOh1ipErbkCF8e9ocdjMHNJll6GPbOf9bO52MRKl2TZPJTpUsixqeyW9d2CLosAp4-zDLwiZU8QScOfKxFG_DeyFslRogPVfsFDkkcQR-xzeBTg-nnGGsAla8EOtjyoXezU0D4kPc4fmZMW-jjfW288_0VbyNo-uCrIcjatk" style={{ width: 'auto', height: '100%' }} width={0} />
                   </div>
                 </div>
               </div>
