@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function OnboardingPage() {
   return (
@@ -25,8 +26,9 @@ export default function OnboardingPage() {
               <p className="text-sm font-bold text-slate-900 dark:text-white leading-none">Christy M.</p>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">NMLS #839210</p>
             </div>
-            <div className="size-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden border-2 border-white dark:border-slate-600 shadow-sm">
-              <img alt="Profile" className="w-full h-full object-cover" data-alt="Professional woman portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwq55_M-1fXnLji8MpBSzbeb_AUzHRt33XFp4eyw1aiVn4WCiYQndOLUETT6gB8MNRu5R0LInAUeC85HJ8kdE5XRRYZB2GQwyRtxa6wBTgDV26wpAt4BKM_hOZtXSRyi7uGGsomLn2NYtxWGAuGO_qZLLxo-waOKlD_n8wIbQtOMY5yj2_67igzb2tTsUjv1GXLXSCmuXykzyO1OnTvI-FxFNZNl2xQrHG6Fdmw89K5ouPq0Yq5CcwiBRH9-4TW8b8Yc_3JTrWrLg" />
+            {/* ⚡ Bolt: Using next/image for profile picture improves LCP and enables automatic image optimization. */}
+            <div className="relative size-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden border-2 border-white dark:border-slate-600 shadow-sm">
+              <Image alt="Profile" className="object-cover" data-alt="Professional woman portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwq55_M-1fXnLji8MpBSzbeb_AUzHRt33XFp4eyw1aiVn4WCiYQndOLUETT6gB8MNRu5R0LInAUeC85HJ8kdE5XRRYZB2GQwyRtxa6wBTgDV26wpAt4BKM_hOZtXSRyi7uGGsomLn2NYtxWGAuGO_qZLLxo-waOKlD_n8wIbQtOMY5yj2_67igzb2tTsUjv1GXLXSCmuXykzyO1OnTvI-FxFNZNl2xQrHG6Fdmw89K5ouPq0Yq5CcwiBRH9-4TW8b8Yc_3JTrWrLg" fill sizes="40px" />
             </div>
           </div>
         </div>
