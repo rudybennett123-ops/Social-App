@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function ContentIntelligencePage() {
   return (
@@ -59,7 +60,8 @@ export default function ContentIntelligencePage() {
         <div className="mt-auto p-4 border-t border-slate-200 dark:border-slate-800">
           <div className="flex items-center gap-3 p-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800/50 cursor-pointer transition-colors">
             <div className="h-9 w-9 rounded-full bg-slate-200 overflow-hidden relative ring-2 ring-white dark:ring-slate-700 shadow-sm">
-              <img alt="Professional headshot of a loan officer" className="object-cover w-full h-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqTSljzCP1FfEHnzb-M7KHnxy6gOtUNkmssUnq7qDUZsYH97UcR0QKAbYMmIEqGCHDRACOohbKhikrE9bRG9p1et8OzIErIdm2ZPH96Ps57ryuu2kUM5n1GlTdQbMSsGaAgArnmBjBCx9FUZlY5mnVRtDVJaAIakVH6DgG7iLB9iCbOXbbUfXlasiyE_47q3-98F8F9aw6VBv-vVlC5EnL1Bbpxu4yD5rZncyrgoed0pk2fsNZI1HSy8OzTawhoQ4kQO9cLIphX2Q" />
+              {/* ⚡ Bolt Optimization: Replace img with next/image for automatic optimization */}
+              <Image alt="Professional headshot of a loan officer" className="object-cover" fill src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqTSljzCP1FfEHnzb-M7KHnxy6gOtUNkmssUnq7qDUZsYH97UcR0QKAbYMmIEqGCHDRACOohbKhikrE9bRG9p1et8OzIErIdm2ZPH96Ps57ryuu2kUM5n1GlTdQbMSsGaAgArnmBjBCx9FUZlY5mnVRtDVJaAIakVH6DgG7iLB9iCbOXbbUfXlasiyE_47q3-98F8F9aw6VBv-vVlC5EnL1Bbpxu4yD5rZncyrgoed0pk2fsNZI1HSy8OzTawhoQ4kQO9cLIphX2Q" sizes="36px" />
             </div>
             <div className="flex flex-col min-w-0">
               <p className="text-sm font-bold text-slate-900 dark:text-white truncate">Michael Scott</p>
@@ -195,7 +197,8 @@ export default function ContentIntelligencePage() {
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <div className="group cursor-pointer">
                   <div className="relative aspect-[9/16] rounded-xl overflow-hidden mb-3 shadow-sm border border-slate-200 dark:border-slate-700">
-                    <img alt="Realistic video preview of market update" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLAvArEvHMwM0ruh68vVKTyFZbETsj-yP5wDWYS6gt7vzRyf4oqm7ymDni7eD_cc0OvXUzMFsdm6ScCsVd8ZWWbfv6Rfy-YHKB6KUWh3fyWCYKBqpsPBNbDSLDv56rwNgjm0hKhnfL1TesmsDlrZTlba_4Lqz-WNXRb-osQ22pqBNlNmci5vnUHQVhC8bdGbOxxp5HKFkCMNrjODTbB9X_9JhB_wGz1U-2MN4gj2JWEQ3wLsMzOdTymZn_OlDFz4zXB6XBxPQ7OGo" />
+                    {/* ⚡ Bolt Optimization: Replace img with next/image for automatic optimization */}
+                    <Image alt="Realistic video preview of market update" className="object-cover group-hover:scale-105 transition-transform duration-500" fill src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLAvArEvHMwM0ruh68vVKTyFZbETsj-yP5wDWYS6gt7vzRyf4oqm7ymDni7eD_cc0OvXUzMFsdm6ScCsVd8ZWWbfv6Rfy-YHKB6KUWh3fyWCYKBqpsPBNbDSLDv56rwNgjm0hKhnfL1TesmsDlrZTlba_4Lqz-WNXRb-osQ22pqBNlNmci5vnUHQVhC8bdGbOxxp5HKFkCMNrjODTbB9X_9JhB_wGz1U-2MN4gj2JWEQ3wLsMzOdTymZn_OlDFz4zXB6XBxPQ7OGo" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw" />
                     <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors flex items-center justify-center">
                       <div className="w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
                         <span className="material-symbols-outlined text-white text-3xl">play_arrow</span>
@@ -208,7 +211,8 @@ export default function ContentIntelligencePage() {
                 </div>
                 <div className="group cursor-pointer">
                   <div className="relative aspect-[9/16] rounded-xl overflow-hidden mb-3 shadow-sm border border-slate-200 dark:border-slate-700">
-                    <img alt="Realistic video preview of loan tips" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGfoR8B-cof9shYCUDruAO0ZnyxNOBxjW-QTBCle9pLVIIvo_OyLI_WBlX3_AkA6Weu01IaAJPOeZnVHPR0TltTIr_jzjJBcD2t80V-uXH35sYsQ17Pbm3Hq9kasyGF_Kk6SkUaoq7nBX0UEI5va--bFPVslWeeGz_jrm9FaROZMi-NRTwLTtab4hUIu2fqdft4G7tef3j4UkWjWft4XtJx-L4wKEkowzMkLo1_dO2NhiDruiSZDI4fHqC_J1ZrsQSkNRTZNZ-dKI" />
+                    {/* ⚡ Bolt Optimization: Replace img with next/image for automatic optimization */}
+                    <Image alt="Realistic video preview of loan tips" className="object-cover group-hover:scale-105 transition-transform duration-500" fill src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGfoR8B-cof9shYCUDruAO0ZnyxNOBxjW-QTBCle9pLVIIvo_OyLI_WBlX3_AkA6Weu01IaAJPOeZnVHPR0TltTIr_jzjJBcD2t80V-uXH35sYsQ17Pbm3Hq9kasyGF_Kk6SkUaoq7nBX0UEI5va--bFPVslWeeGz_jrm9FaROZMi-NRTwLTtab4hUIu2fqdft4G7tef3j4UkWjWft4XtJx-L4wKEkowzMkLo1_dO2NhiDruiSZDI4fHqC_J1ZrsQSkNRTZNZ-dKI" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw" />
                     <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors flex items-center justify-center">
                       <div className="w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
                         <span className="material-symbols-outlined text-white text-3xl">play_arrow</span>
@@ -221,7 +225,8 @@ export default function ContentIntelligencePage() {
                 </div>
                 <div className="group cursor-pointer">
                   <div className="relative aspect-[9/16] rounded-xl overflow-hidden mb-3 shadow-sm border border-slate-200 dark:border-slate-700">
-                    <img alt="Realistic video preview of neighborhood tour" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZQODjRnkcAnDOv-uq-vjFcaUSsQDG3_pnlDQFgGQQB38giLdUrynpUiAghOA5TkaA79khKlvlWbKOdnaZrSdPM1Whk1vS14YDv8jnJQOSSI9FtxZqfXiYpcY_KvSvUYFrlQRuyoodRrRODJ5NNCR4cSO7kT0uCB11J5WAPVw4BPmThYI7zGh4oNh54ZVk1hSdZfu8koLTuE8g2SYdKO3wQtBOq-vC0hMhD9onV9YXGeX5nfDMTbG4e8FrffbcIpySGU3aTehw8Fw" />
+                    {/* ⚡ Bolt Optimization: Replace img with next/image for automatic optimization */}
+                    <Image alt="Realistic video preview of neighborhood tour" className="object-cover group-hover:scale-105 transition-transform duration-500" fill src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZQODjRnkcAnDOv-uq-vjFcaUSsQDG3_pnlDQFgGQQB38giLdUrynpUiAghOA5TkaA79khKlvlWbKOdnaZrSdPM1Whk1vS14YDv8jnJQOSSI9FtxZqfXiYpcY_KvSvUYFrlQRuyoodRrRODJ5NNCR4cSO7kT0uCB11J5WAPVw4BPmThYI7zGh4oNh54ZVk1hSdZfu8koLTuE8g2SYdKO3wQtBOq-vC0hMhD9onV9YXGeX5nfDMTbG4e8FrffbcIpySGU3aTehw8Fw" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw" />
                     <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors flex items-center justify-center">
                       <div className="w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
                         <span className="material-symbols-outlined text-white text-3xl">play_arrow</span>
@@ -234,7 +239,8 @@ export default function ContentIntelligencePage() {
                 </div>
                 <div className="group cursor-pointer">
                   <div className="relative aspect-[9/16] rounded-xl overflow-hidden mb-3 shadow-sm border border-slate-200 dark:border-slate-700">
-                    <img alt="Realistic video preview of credit tips" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0vn86zO6UwlXXIbEpOMvi4_7mp0qItI9288Ln4BKTjCR12BX-2YMDoUw3tiWehu__y-9jTDCGTRK_2qURjsVYaow9Pkr4OcVgTtAhjsnbq2KKZuBu1y_h9W2x-76bgEkaljO1XbyF5yia8EXZIiwLns7FCvCj9HF7Q9uqr71ncIiNX0LNFRHGVsy6gRN-EhvfVAYwfdXjCeje80fWgrBK15O3UAQjSNEPiizlN2cjSJK1O_vZs1rhwzWr6XshC6R-lxFLxLkeUMk" />
+                    {/* ⚡ Bolt Optimization: Replace img with next/image for automatic optimization */}
+                    <Image alt="Realistic video preview of credit tips" className="object-cover group-hover:scale-105 transition-transform duration-500" fill src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0vn86zO6UwlXXIbEpOMvi4_7mp0qItI9288Ln4BKTjCR12BX-2YMDoUw3tiWehu__y-9jTDCGTRK_2qURjsVYaow9Pkr4OcVgTtAhjsnbq2KKZuBu1y_h9W2x-76bgEkaljO1XbyF5yia8EXZIiwLns7FCvCj9HF7Q9uqr71ncIiNX0LNFRHGVsy6gRN-EhvfVAYwfdXjCeje80fWgrBK15O3UAQjSNEPiizlN2cjSJK1O_vZs1rhwzWr6XshC6R-lxFLxLkeUMk" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw" />
                     <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors flex items-center justify-center">
                       <div className="w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
                         <span className="material-symbols-outlined text-white text-3xl">play_arrow</span>
