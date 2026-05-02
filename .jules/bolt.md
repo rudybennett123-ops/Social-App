@@ -1,0 +1,3 @@
+## 2024-05-02 - [Next.js Image Optimization on Brand Manager Page]
+**Learning:** The application has a tendency to use unoptimized standard `<img>` tags in complex interactive UI components, leading to potential LCP bottlenecks and unnecessary bandwidth consumption.
+**Action:** Always scan for `<img>` tags in interactive or heavily styled components and replace them with `next/image` ensuring parent containers use `relative` positioning and explicit heights to prevent layout collapse when using the `fill` prop. Remember to add external domains (like `lh3.googleusercontent.com`) to `next.config.ts`.
