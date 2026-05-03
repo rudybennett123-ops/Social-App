@@ -1,0 +1,3 @@
+## 2024-05-18 - Replacing raw img tags with Next.js Image
+**Learning:** Found several pages triggering `@next/next/no-img-element` lint warnings. Replacing `<img>` tags with `<Image />` component from `next/image` ensures automatic image optimization, improving LCP and reducing bandwidth. Note that the `next/image` component requires the `width` and `height` props or `fill`. When using `fill`, the parent element must be assigned `position: relative`. Also remember to configure external image sources in `next.config.ts`.
+**Action:** When working on Bolt performance tasks involving images, always prioritize converting raw `<img>` tags to `<Image />` for LCP and bandwidth optimization, and keep the layout stable.
