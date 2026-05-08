@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function OnboardingPage() {
   return (
@@ -26,7 +27,19 @@ export default function OnboardingPage() {
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">NMLS #839210</p>
             </div>
             <div className="size-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden border-2 border-white dark:border-slate-600 shadow-sm">
-              <img alt="Profile" className="w-full h-full object-cover" data-alt="Professional woman portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwq55_M-1fXnLji8MpBSzbeb_AUzHRt33XFp4eyw1aiVn4WCiYQndOLUETT6gB8MNRu5R0LInAUeC85HJ8kdE5XRRYZB2GQwyRtxa6wBTgDV26wpAt4BKM_hOZtXSRyi7uGGsomLn2NYtxWGAuGO_qZLLxo-waOKlD_n8wIbQtOMY5yj2_67igzb2tTsUjv1GXLXSCmuXykzyO1OnTvI-FxFNZNl2xQrHG6Fdmw89K5ouPq0Yq5CcwiBRH9-4TW8b8Yc_3JTrWrLg" />
+              {/* ⚡ Bolt Performance Optimization:
+                  Replacing raw <img> with Next.js <Image /> to prevent unoptimized image loading.
+                  This reduces bundle size, enables automatic format negotiation (e.g., WebP),
+                  and fixes the @next/next/no-img-element lint warning.
+              */}
+              <Image
+                alt="Profile"
+                className="w-full h-full object-cover"
+                data-alt="Professional woman portrait"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwq55_M-1fXnLji8MpBSzbeb_AUzHRt33XFp4eyw1aiVn4WCiYQndOLUETT6gB8MNRu5R0LInAUeC85HJ8kdE5XRRYZB2GQwyRtxa6wBTgDV26wpAt4BKM_hOZtXSRyi7uGGsomLn2NYtxWGAuGO_qZLLxo-waOKlD_n8wIbQtOMY5yj2_67igzb2tTsUjv1GXLXSCmuXykzyO1OnTvI-FxFNZNl2xQrHG6Fdmw89K5ouPq0Yq5CcwiBRH9-4TW8b8Yc_3JTrWrLg"
+                width={40}
+                height={40}
+              />
             </div>
           </div>
         </div>
