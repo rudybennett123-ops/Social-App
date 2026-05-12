@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function LandingPage() {
   return (
@@ -53,9 +54,9 @@ export default function LandingPage() {
               </div>
               <div className="mt-8 flex items-center justify-center gap-4 text-sm text-subtext-light dark:text-subtext-dark lg:justify-start">
                 <div className="flex -space-x-2">
-                  <img alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCvrDxhDFLaEpIp7cOQK2FHNcODBUgA4FShEXNTJXvQQ4ecJ4_2xOvf8ENVNIUA5pzUNAs7KKOQdv9VBYEAssMIaq4sXVN-sMlNXvcvIsSX45YPr8yMYE3E0jq-K15I0OD6pPyMEfD1cyNHFcPCkeUw5v94aj5PDPTw0CGfFKAn_rlLvGYJMrdMz_wpUA20X4sfOB0tHmM04-aa9EfI5HiZwZ632aJFPJqX7tp4ZX7mORcbGkNgqE5jGlMdRxZjeQVUCl1ZzV57Ic" />
-                  <img alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE-DPi60dCVk7AMm_2UFRiT7LxM8TQyD4BhTyIU45LGJSaxi3zV6dG3KKuu_UP_x_Qfrv_wRt7xeIVX5ZyLBy2d2v41TYMbrxN5MCRM7zV1lDZjjYgLwaTxwbTyzeBw5QRpkxdekHAqI99Qap9H98_uvbATXVbutoLKZ6V7ycylSimWfmzOdPGAAUSTXOmKgSIKdzEmMikqhlEc4ULBAiX0lz8B6QwyEhr9rd0BFlCcsHre_lJ1utd1noC8q2paUZsLp0mL3mEvPQ" />
-                  <img alt="User Avatar" className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1LOumWoBMB4rQMPtyjmkGu6ZYjTSi9EL5w5OgA-X2uWOdLVfZ_aqtRVPfTr_neHeWcCh0dppTGNnmXnZZbqLrkA1qB-VJaGcbnHgxjRFiSvMkAPml235xEGKRbhRprJFZ-00xHhT0Ahbmuxc56wyDOyCGptZQPqOFv9WTdgVmavj4mD7kKBcWD3bDq8M2fxOnUrIhMK4miIsQsOvYbf1mkfQLY1ZFNjDURbAxV19XGjTvPJDp6iVRUrYLUsHW2tBFl0CIaNwjeAI" />
+                  <Image alt="User Avatar" width={32} height={32} className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCvrDxhDFLaEpIp7cOQK2FHNcODBUgA4FShEXNTJXvQQ4ecJ4_2xOvf8ENVNIUA5pzUNAs7KKOQdv9VBYEAssMIaq4sXVN-sMlNXvcvIsSX45YPr8yMYE3E0jq-K15I0OD6pPyMEfD1cyNHFcPCkeUw5v94aj5PDPTw0CGfFKAn_rlLvGYJMrdMz_wpUA20X4sfOB0tHmM04-aa9EfI5HiZwZ632aJFPJqX7tp4ZX7mORcbGkNgqE5jGlMdRxZjeQVUCl1ZzV57Ic" />
+                  <Image alt="User Avatar" width={32} height={32} className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE-DPi60dCVk7AMm_2UFRiT7LxM8TQyD4BhTyIU45LGJSaxi3zV6dG3KKuu_UP_x_Qfrv_wRt7xeIVX5ZyLBy2d2v41TYMbrxN5MCRM7zV1lDZjjYgLwaTxwbTyzeBw5QRpkxdekHAqI99Qap9H98_uvbATXVbutoLKZ6V7ycylSimWfmzOdPGAAUSTXOmKgSIKdzEmMikqhlEc4ULBAiX0lz8B6QwyEhr9rd0BFlCcsHre_lJ1utd1noC8q2paUZsLp0mL3mEvPQ" />
+                  <Image alt="User Avatar" width={32} height={32} className="inline-block size-8 rounded-full ring-2 ring-white dark:ring-background-dark object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1LOumWoBMB4rQMPtyjmkGu6ZYjTSi9EL5w5OgA-X2uWOdLVfZ_aqtRVPfTr_neHeWcCh0dppTGNnmXnZZbqLrkA1qB-VJaGcbnHgxjRFiSvMkAPml235xEGKRbhRprJFZ-00xHhT0Ahbmuxc56wyDOyCGptZQPqOFv9WTdgVmavj4mD7kKBcWD3bDq8M2fxOnUrIhMK4miIsQsOvYbf1mkfQLY1ZFNjDURbAxV19XGjTvPJDp6iVRUrYLUsHW2tBFl0CIaNwjeAI" />
                 </div>
                 <p>Trusted by 2,000+ LOs</p>
               </div>
@@ -75,7 +76,8 @@ export default function LandingPage() {
                     <div className="h-2 w-24 rounded-full bg-slate-200 dark:bg-slate-700"></div>
                   </div>
                   <div className="flex-1 relative group cursor-pointer bg-slate-900">
-                    <img alt="Mortgage professional recording video" className="h-full w-full object-cover opacity-90 transition-opacity group-hover:opacity-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMGhPU-SqKpa04LThoKPNf5u0V7JmZ4S1bGBfb11adeO6JhowlP9A6lIYnhY7qyH4G6GOnEnzJQ-W1yuQSEWeTFKXL9YKnJ7d9KCG3e-_aECUs8Y4FW0ZZjFahT8VqAmu4VLyNb3t_jMZ051zzOiEFkDgH42hKnspsp2NqiuRhJweFFPMutQiexCxSw13vJk2uzxhNlz4bBfdykaM6XFEiri2tO4JogCVHlprNWYH30xfmmVw-3c2egOubrKK1KM2RHdM-baZy8EA" />
+                    {/* ⚡ Bolt: Using next/image for the hero LCP image to improve load time */}
+                    <Image fill priority={true} sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" alt="Mortgage professional recording video" className="h-full w-full object-cover opacity-90 transition-opacity group-hover:opacity-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMGhPU-SqKpa04LThoKPNf5u0V7JmZ4S1bGBfb11adeO6JhowlP9A6lIYnhY7qyH4G6GOnEnzJQ-W1yuQSEWeTFKXL9YKnJ7d9KCG3e-_aECUs8Y4FW0ZZjFahT8VqAmu4VLyNb3t_jMZ051zzOiEFkDgH42hKnspsp2NqiuRhJweFFPMutQiexCxSw13vJk2uzxhNlz4bBfdykaM6XFEiri2tO4JogCVHlprNWYH30xfmmVw-3c2egOubrKK1KM2RHdM-baZy8EA" />
                     <div className="absolute inset-0 flex items-center justify-center">
                       <div className="flex size-16 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm transition-transform group-hover:scale-110">
                         <span className="material-symbols-outlined text-4xl text-white">play_arrow</span>
