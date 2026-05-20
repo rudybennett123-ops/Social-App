@@ -1,0 +1,3 @@
+## 2024-05-20 - [Next.js Image `fill` without Fixed Parent Height]
+**Learning:** Using `next/image` with the `fill` prop typically requires the parent to have a fixed height to prevent layout collapse. However, in this Next.js app, assigning `relative flex-1` to the parent wrapper allows the `<Image fill />` to properly inherit its bounds from a higher-level grid/aspect-ratio constraint without adding redundant inline height styles.
+**Action:** Always verify parent container constraints (`relative`, `flex-1`, `aspect-[ratio]`) before assuming explicit pixel heights are required when migrating large LCP images to Next.js `<Image />`.
