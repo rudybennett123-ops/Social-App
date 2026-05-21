@@ -1,0 +1,3 @@
+## 2024-05-18 - [Next.js Playwright Verification Dependencies]
+**Learning:** `pnpm add` does not support the `--no-save` flag, which is critical when we need to install temporary verification dependencies without accidentally modifying the project's lockfiles (specifically, generating an unauthorized `pnpm-lock.yaml` and replacing `package-lock.json`).
+**Action:** When installing Playwright or other temporary verification tools, always use `npm install --no-save @playwright/test @playwright/browser-chromium` followed by `npx playwright install chromium`. This ensures strict boundaries against unauthorized dependency modifications in `package.json` while securing the correct browser binaries.
