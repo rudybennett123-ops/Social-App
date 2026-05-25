@@ -1,0 +1,3 @@
+## 2026-05-25 - [LCP Optimization via next/image for Landing Page]
+**Learning:** This Next.js application relies on external images (from lh3.googleusercontent.com) for critical above-the-fold content (like the hero section in the Landing Page). Native `<img>` tags do not automatically prioritize or properly size these remote images, which can hurt the Largest Contentful Paint (LCP) metric.
+**Action:** When working on LCP optimizations, utilize Next.js's `<Image />` component with `priority={true}` and `fill` props (inside a `relative` positioned parent), ensuring `images.remotePatterns` is configured in `next.config.ts` to authorize the external source domain.
