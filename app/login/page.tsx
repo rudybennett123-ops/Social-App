@@ -98,7 +98,7 @@ export default function LoginPage() {
             </form>
             <div className="pt-6 text-center">
               <p className="text-sm text-slate-500">
-                Don't have an account? <a className="font-bold text-navy-dark hover:text-accent transition-colors" href="#">Request Access</a>
+                Don&apos;t have an account? <a className="font-bold text-navy-dark hover:text-accent transition-colors" href="#">Request Access</a>
               </p>
             </div>
           </div>

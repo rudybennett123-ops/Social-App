@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function LandingPage() {
   return (
@@ -75,7 +76,8 @@ export default function LandingPage() {
                     <div className="h-2 w-24 rounded-full bg-slate-200 dark:bg-slate-700"></div>
                   </div>
                   <div className="flex-1 relative group cursor-pointer bg-slate-900">
-                    <img alt="Mortgage professional recording video" className="h-full w-full object-cover opacity-90 transition-opacity group-hover:opacity-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMGhPU-SqKpa04LThoKPNf5u0V7JmZ4S1bGBfb11adeO6JhowlP9A6lIYnhY7qyH4G6GOnEnzJQ-W1yuQSEWeTFKXL9YKnJ7d9KCG3e-_aECUs8Y4FW0ZZjFahT8VqAmu4VLyNb3t_jMZ051zzOiEFkDgH42hKnspsp2NqiuRhJweFFPMutQiexCxSw13vJk2uzxhNlz4bBfdykaM6XFEiri2tO4JogCVHlprNWYH30xfmmVw-3c2egOubrKK1KM2RHdM-baZy8EA" />
+                    {/* ⚡ Bolt: Optimized LCP hero image with next/image and priority flag for faster loading */}
+                    <Image alt="Mortgage professional recording video" className="object-cover opacity-90 transition-opacity group-hover:opacity-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMGhPU-SqKpa04LThoKPNf5u0V7JmZ4S1bGBfb11adeO6JhowlP9A6lIYnhY7qyH4G6GOnEnzJQ-W1yuQSEWeTFKXL9YKnJ7d9KCG3e-_aECUs8Y4FW0ZZjFahT8VqAmu4VLyNb3t_jMZ051zzOiEFkDgH42hKnspsp2NqiuRhJweFFPMutQiexCxSw13vJk2uzxhNlz4bBfdykaM6XFEiri2tO4JogCVHlprNWYH30xfmmVw-3c2egOubrKK1KM2RHdM-baZy8EA" fill priority sizes="(max-width: 1024px) 100vw, 50vw" />
                     <div className="absolute inset-0 flex items-center justify-center">
                       <div className="flex size-16 items-center justify-center rounded-full bg-white/20 backdrop-blur-sm transition-transform group-hover:scale-110">
                         <span className="material-symbols-outlined text-4xl text-white">play_arrow</span>
