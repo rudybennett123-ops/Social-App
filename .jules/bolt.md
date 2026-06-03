@@ -1,0 +1,3 @@
+## 2024-06-03 - [Next.js Image LCP Optimization]
+**Learning:** Hero images (LCP elements) with fixed height but unknown width can collapse their layout when `sizes` are misconfigured or the parent relies on content for height. Using `<Image fill priority={true} />` requires a `relative` wrapper div to retain boundaries seamlessly. External images must be whitelisted in `next.config.ts`.
+**Action:** Always verify `images.remotePatterns` configuration in `next.config.ts` when introducing `next/image` for external sources, ensure parent containers use `position: relative`, and prioritize LCP elements with `priority={true}`.
