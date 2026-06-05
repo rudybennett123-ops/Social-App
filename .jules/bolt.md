@@ -1,0 +1,3 @@
+## 2024-06-05 - [Hero Image Optimization with next/image]
+**Learning:** For optimal LCP performance, native `<img>` tags for hero/above-the-fold images should be replaced with Next.js `<Image />` component using the `priority={true}` property. Also, setting explicit `sizes` is critical when using `fill` to prevent loading unnecessarily large images.
+**Action:** Always verify `images.remotePatterns` in `next.config.ts` when introducing external images, and use `priority` along with tailored `sizes` for critical path images.
