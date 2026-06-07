@@ -1,0 +1,3 @@
+## 2024-11-20 - Prioritize Hero Images with next/image
+**Learning:** Standard `<img>` tags for above-the-fold hero images negatively impact LCP (Largest Contentful Paint) because they don't automatically trigger high-priority preloading. Next.js `<Image priority={true} />` fixes this by adding a `<link rel="preload">` in the head and dropping `loading="lazy"`.
+**Action:** Always ensure that hero images (the primary LCP element on the screen) are using the Next.js `Image` component with `priority={true}` explicitly set. Also remember to add external image domains to `images.remotePatterns` in `next.config.ts` for Next.js to optimize them.
