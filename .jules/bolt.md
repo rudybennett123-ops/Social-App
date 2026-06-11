@@ -1,0 +1,3 @@
+## 2024-06-11 - [Optimize Hero Image LCP]
+**Learning:** The Next.js `<Image />` component should use `priority={true}` for hero (LCP) elements to guarantee optimal loading performance. Additionally, external image sources used with this component must be explicitly configured in `next.config.ts` under `images.remotePatterns`.
+**Action:** When working on LCP elements, ensure `priority={true}` is set on `<Image />`. When replacing standard `<img>` tags with external domains with Next.js images, make sure to add the origin to `images.remotePatterns` in `next.config.ts` first.
