@@ -1,0 +1,3 @@
+## 2024-06-13 - [Optimize LCP and standard images using next/image]
+**Learning:** LCP hero images require `priority={true}` when using `<Image />` in Next.js to avoid lazy-loading delays. Furthermore, when utilizing the `fill` prop with Next.js images, the parent container must possess `position: relative` to prevent layout collapse and correctly constrain the image. A safe fallback responsive width like `sizes="100vw"` is essential to avoid Next.js complaining about missing sizes when using `fill`.
+**Action:** When updating standard `<img>` tags to `next/image`, always explicitly mark hero images with `priority`, verify that parent containers have the `relative` class when utilizing `fill`, and configure `sizes` appropriately based on the layout context.
