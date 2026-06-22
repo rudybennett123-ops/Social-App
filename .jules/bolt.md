@@ -1,0 +1,3 @@
+## 2024-06-22 - Next.js Image Optimization with 'fill'
+**Learning:** When replacing a standard <img> with Next.js <Image fill /> inside a relatively positioned container, explicit dimensional classes (like h-full w-full) should be removed from the <Image> component as they are handled automatically by the fill prop and can cause styling conflicts.
+**Action:** Always ensure the parent container has 'position: relative' and remove h-full/w-full from the image element when using the fill prop.
