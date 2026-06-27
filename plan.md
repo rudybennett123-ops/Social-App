@@ -1,0 +1,5 @@
+1. **Understand the Goal**: Identify ONE small performance improvement in this Next.js project. We found several standard HTML `<img>` tags in `app/page.tsx` loading remote images (from `lh3.googleusercontent.com`).
+2. **Current Implementation**: The application is currently using standard `<img>` tags for avatar images and hero/sample images.
+3. **Proposed Optimization**: Replace the standard `<img>` tag of the LCP (Largest Contentful Paint) image or a highly visible above-the-fold image with Next.js's native `<Image />` component to leverage built-in image optimization (like automatic WebP/AVIF conversion, correct sizing, and lazy loading). Specifically, the hero image at line 78 in `app/page.tsx` (`"Mortgage professional recording video"`) is a prime candidate. Since it is likely an LCP element, it should also have `priority={true}` set.
+4. **Configuration Change**: We need to update `next.config.ts` to add `lh3.googleusercontent.com` to `images.remotePatterns` to allow the `<Image>` component to fetch from this external domain.
+5. **Measurements**: We'll measure the build time/lint success and visually verify using Playwright.
