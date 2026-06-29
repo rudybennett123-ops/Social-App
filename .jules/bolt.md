@@ -1,0 +1,3 @@
+## 2024-06-29 - Unoptimized Hero Image Pattern
+**Learning:** The landing page `app/page.tsx` uses standard HTML `<img>` tags for critical above-the-fold content instead of Next.js `<Image>` component. This misses out on automatic WebP/AVIF conversion, lazy loading prevention (priority), and intrinsic sizing.
+**Action:** Replace `<img>` tags with `next/image` in `app/page.tsx`, specifically the LCP (Largest Contentful Paint) image in the hero section, configuring `priority={true}` and appropriate dimensions. Ensure the `next.config.ts` has `remotePatterns` set for `lh3.googleusercontent.com` to allow external Next.js Image optimization.
