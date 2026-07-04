@@ -1,0 +1,3 @@
+## 2024-07-04 - Next.js Image Optimization
+**Learning:** Found unoptimized standard `<img>` tags for hero and content images in `app/page.tsx` on a Next.js app. Next.js provides the `<Image>` component which automatically optimizes images for performance (lazy loading, responsive sizes, WebP/AVIF formats, preventing Layout Shifts). Using `fill` is particularly effective when parents are already relative constraints.
+**Action:** Replace `<img>` tags with `next/image`'s `<Image>` component, ensuring `next.config.ts` has the correct `remotePatterns` configuration for external hosts like `lh3.googleusercontent.com`. Apply `priority` prop to hero/above-the-fold images to optimize LCP.
