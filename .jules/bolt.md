@@ -1,0 +1,3 @@
+## 2024-07-08 - [Optimize Next.js Images for LCP]
+**Learning:** Next.js `next/image` is crucial for optimizing images, especially the LCP (Largest Contentful Paint) image. Using native `<img>` tags on hero elements causes slower LCP and higher bandwidth, which is flagged by the ESLint rules and affects performance metrics.
+**Action:** Replace `<img>` tags with `<Image />` from `next/image` to optimize loading. We'll add the remote pattern to `next.config.ts`, import `Image` from `next/image`, and apply `priority` to the main hero image to improve the LCP metric. Use `fill` for images that need to adjust to their container's aspect ratio, removing manual dimensional classes like `w-full h-full` which can cause conflicts with the `fill` prop.
